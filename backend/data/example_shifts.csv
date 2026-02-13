@@ -1,0 +1,4 @@
+Shift Name,Date,Sort Rate,Sort Rate Target,Density,Density Target,Tote Utilization,Tote Target,MP Rate,MP Target,Labor Hours Planned,Labor Hours Actual,Freight Mix %,LC1 Hours
+Night A,2026-01-02,2950,3200,0.72,0.8,81,88,187,205,410,428,46,87
+Night B,2026-01-03,3125,3200,0.78,0.8,85,88,198,205,405,409,43,82
+Day A,2026-01-03,3288,3200,0.81,0.8,89,88,210,205,390,388,48,79
